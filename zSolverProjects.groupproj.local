@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2017/11/24 14:05:45.613,C:\work\solverware\zSolver\v2\zSolverProjects.groupproj=C:\work\solverware\zSolver\v2\ProjectGroup2.groupproj</Transaction>
+  </Transactions>
+	<Default.Personality>
+		<Projects ActiveProject="C:\work\solverware\zSolver\v2\zSolver.dproj"/>
+	</Default.Personality>
+</BorlandProject>

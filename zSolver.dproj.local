@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2016/07/23 18:59:35.000.480,=C:\Users\Mike\Documents\RAD Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2016/07/23 19:00:59.000.022,C:\Users\Mike\Documents\RAD Studio\Projects\Project2.dproj=C:\Users\Mike\Documents\RAD Studio\Projects\zSolver.dproj</Transaction>
+    <Transaction>2016/07/23 19:01:23.000.154,C:\Users\Mike\Documents\RAD Studio\Projects\Unit3.dfm=C:\work\solverware\zSolver\v2\main.dfm</Transaction>
+    <Transaction>2016/07/23 19:01:23.000.154,C:\Users\Mike\Documents\RAD Studio\Projects\Unit3.pas=C:\work\solverware\zSolver\v2\main.pas</Transaction>
+    <Transaction>2016/07/23 19:01:30.000.383,C:\Users\Mike\Documents\RAD Studio\Projects\zSolver.dproj=C:\work\solverware\zSolver\v2\zSolver.dproj</Transaction>
+    <Transaction>2016/07/23 19:01:59.000.015,=C:\work\solverware\zSolver\v2\AGA8.pas</Transaction>
+    <Transaction>2016/08/01 19:18:51.000.865,=C:\work\solverware\zSolver\v2\CustomModule.pas</Transaction>
+    <Transaction>2016/08/01 19:18:51.000.985,=C:\work\solverware\zSolver\v2\module1.pas</Transaction>
+    <Transaction>2016/08/01 19:18:51.000.928,=C:\work\solverware\zSolver\v2\dmActions.pas</Transaction>
+    <Transaction>2016/08/01 19:18:52.000.010,=C:\work\solverware\zSolver\v2\Modules.pas</Transaction>
+    <Transaction>2016/08/01 21:14:25.000.729,=C:\work\solverware\zSolver\v2\Unit1.pas</Transaction>
+    <Transaction>2016/08/01 21:14:55.000.312,C:\work\solverware\zSolver\v2\zSolverModule.pas=C:\work\solverware\zSolver\v2\Unit1.pas</Transaction>
+    <Transaction>2016/08/01 21:14:55.000.312,C:\work\solverware\zSolver\v2\zSolverModule.dfm=C:\work\solverware\zSolver\v2\Unit1.dfm</Transaction>
+    <Transaction>2017/11/20 13:30:10.000.070,=C:\work\solverware\zSolver\v2\Unit1.pas</Transaction>
+    <Transaction>2017/11/20 13:31:48.000.492,C:\work\solverware\zSolver\v2\Unit1.pas=C:\work\solverware\zSolver\v2\ISO12213_2.pas</Transaction>
+    <Transaction>2017/11/20 13:32:11.000.503,C:\work\solverware\zSolver\v2\ISO12213_2.pas=C:\work\solverware\zSolver\v2\models\ISO12213_2.pas</Transaction>
+    <Transaction>2017/11/20 13:32:54.000.439,=C:\work\solverware\zSolver\v2\models\aga8.for</Transaction>
+    <Transaction>2017/11/20 13:33:30.000.834,C:\work\solverware\zSolver\v2\AGA8.pas=C:\work\solverware\zSolver\v2\models\AGA8.pas</Transaction>
+    <Transaction>2017/11/21 10:04:49.000.079,=C:\work\solverware\zSolver\v2\docs\ISO_12213-2.pdf</Transaction>
+    <Transaction>2017/11/24 14:07:43.000.912,C:\work\solverware\zSolver\v2\main.pas=C:\work\solverware\zSolver\v2\views\main.pas</Transaction>
+    <Transaction>2017/11/24 14:07:43.000.912,C:\work\solverware\zSolver\v2\main.dfm=C:\work\solverware\zSolver\v2\views\main.dfm</Transaction>
+    <Transaction>2017/11/24 17:32:51.392,=C:\work\solverware\zSolver\v2\Unit1.pas</Transaction>
+    <Transaction>2017/11/24 17:33:44.152,C:\work\solverware\zSolver\v2\models\AGA8Solver.pas=C:\work\solverware\zSolver\v2\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{4EFEA20C-2244-4A56-A12C-236604220B34}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="zSolver.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Test\zSolverTests.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="zSolver">
+        <MSBuild Projects="zSolver.dproj"/>
+    </Target>
+    <Target Name="zSolver:Clean">
+        <MSBuild Projects="zSolver.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="zSolver:Make">
+        <MSBuild Projects="zSolver.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="zSolverTests">
+        <MSBuild Projects="Test\zSolverTests.dproj"/>
+    </Target>
+    <Target Name="zSolverTests:Clean">
+        <MSBuild Projects="Test\zSolverTests.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="zSolverTests:Make">
+        <MSBuild Projects="Test\zSolverTests.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="zSolver;zSolverTests"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="zSolver:Clean;zSolverTests:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="zSolver:Make;zSolverTests:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
